@@ -16,6 +16,6 @@
 # start - retracts arm fully
 # dpad up - rotate arm to high goal
 # dpad right - rotate arm to middle goal
-# back / capture - rotates arm down fully
+# back / capture - rotates arm down fully - constant check
 # right bumper - rotate arm all the way in (and reset encoder)
 # left joystick - manually rotates
