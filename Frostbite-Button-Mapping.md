@@ -9,7 +9,7 @@
 ## Intake
 ### a - spins wheels in
 ### b - opens if closed, closes if opens
-# x - spins wheels out
+### x - spins wheels out
 
 ## Arm
 ### start - retracts arm fully and resets encoder
