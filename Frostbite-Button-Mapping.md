@@ -3,6 +3,7 @@
 ### x - drive to and line up with nearest grid position
 ### right bumper - slows down robot
 ### back / capture - reset gyro and tag
+### dpad up - (let me figure out what it does, I'll update this later)
 
 ## Driver Keymap
 ![1000 cb=20210102193755(1)](https://user-images.githubusercontent.com/114252157/224327906-d519d683-c078-49ec-a4aa-d21c0e46543d.png)
@@ -24,8 +25,8 @@
 
 ## Automatic Stuff
 ### y - rotate arm to HPS pickup
-### dpad up - rotate arm to high goal
-### dpad right - rotate arm to middle goal
+### dpad up - automatically score cone top
+### dpad right - automatically score cone middle
 ### dpad left - Stows the arm (retracts and rotates down completely)
 ### right bumper - Signals for a cube - LEDs and to robot
 ### left bumper - Signals for a cone - LEDs and to robot
