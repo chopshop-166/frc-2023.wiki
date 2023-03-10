@@ -3,7 +3,6 @@
 ### x - drive to and line up with nearest grid position
 ### right bumper - slows down robot
 ### back / capture - reset gyro and tag
-### dpad up - (let me figure out what it does, I'll update this later)
 
 ## Driver Keymap
 ![1000 cb=20210102193755(1)](https://user-images.githubusercontent.com/114252157/224327906-d519d683-c078-49ec-a4aa-d21c0e46543d.png)
