@@ -4,6 +4,10 @@
 ### right bumper - slows down robot
 ### back / capture - reset gyro and tag
 
+## Driver Keymap
+![1000 cb=20210102193755(1)](https://user-images.githubusercontent.com/114252157/224327906-d519d683-c078-49ec-a4aa-d21c0e46543d.png)
+
+
 
 # Copilot
 ## Intake
@@ -25,4 +29,7 @@
 ### dpad left - Stows the arm (retracts and rotates down completely)
 ### right bumper - Signals for a cube - LEDs and to robot
 ### left bumper - Signals for a cone - LEDs and to robot
+
+## Co-Pilot Keymap
+![1000 cb=20210102193755](https://user-images.githubusercontent.com/114252157/224327965-52920ed7-2f38-4ed0-882f-304adbd4e30e.png)
 
