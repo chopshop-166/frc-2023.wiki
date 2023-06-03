@@ -8,7 +8,7 @@
 ### x - rotate to 180 degrees
 ### y - automatically balance
 
-## Driver Keymap (NOT UPDATES)
+## Driver Keymap (NOT UPDATED)
 ![1000 cb=20210102193755(1)](https://user-images.githubusercontent.com/114252157/224327906-d519d683-c078-49ec-a4aa-d21c0e46543d.png)
 
 
